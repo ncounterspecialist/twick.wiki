@@ -4,4 +4,4 @@
 
 **Undo/Redo support (coming soon)**
 
-**AI-generated captions **
+**AI-generated captions**
